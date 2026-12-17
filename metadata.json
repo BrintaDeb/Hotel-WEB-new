@@ -1,0 +1,6 @@
+{
+  "name": "Hotel 6000 · Lucerne",
+  "description": "Hotel 6000 is your 3-star superior digital-first lifestyle city hotel in the heart of Lucerne, Switzerland. 150 rooms, self-check-in, Eats 6000, Roof 6000, and inspiring spaces between the lake, the city, and the mountains.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
